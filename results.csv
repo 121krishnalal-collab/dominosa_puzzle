@@ -1,0 +1,17 @@
+level,solver,states,moves,undos,stored,time_ms,solved,puzzles
+3,Plain backtracking,28.5,27.5,17.5,11.0,0.073,30,30
+3,Smart backtracking,11.0,10.0,0.0,11.0,0.354,30,30
+3,Depth-first B&B,31.5,30.0,20.0,11.0,1.031,30,30
+3,Best-first B&B,12.5,16.5,0.0,17.5,2.0,30,30
+4,Plain backtracking,61.0,60.0,45.0,16.0,0.177,30,30
+4,Smart backtracking,16.0,15.0,0.0,16.0,0.758,30,30
+4,Depth-first B&B,68.0,64.5,49.5,17.0,3.774,30,30
+4,Best-first B&B,21.0,26.5,0.0,27.5,4.658,30,30
+5,Plain backtracking,161.5,160.5,139.5,22.0,0.504,20,20
+5,Smart backtracking,22.0,21.0,0.0,22.0,1.472,20,20
+5,Depth-first B&B,796.5,837.0,816.0,24.0,68.7,20,20
+5,Best-first B&B,38.5,50.0,0.0,51.0,11.055,20,20
+6,Plain backtracking,765.5,764.5,736.5,29.0,2.621,10,10
+6,Smart backtracking,29.0,28.0,0.0,29.0,2.586,10,10
+6,Depth-first B&B,7413.0,7420.5,7392.5,33.0,885.22,10,10
+6,Best-first B&B,84.0,111.0,0.0,112.0,31.808,10,10
